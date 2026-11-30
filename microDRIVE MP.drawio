@@ -58,22 +58,22 @@
           <mxGeometry height="23" width="23" x="117" as="geometry" />
         </mxCell>
         <mxCell id="RAQaAbIi6CZP93ysJ_h6-0" parent="kSQmb1OjuLACP61J_TWD-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=8;align=center;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;PSU_1&lt;/div&gt;&lt;div&gt;ITECH IT-M3912C-80&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="170" x="377.5" y="-30" as="geometry" />
+          <mxGeometry height="130" width="170" x="402.75" y="-20" as="geometry" />
         </mxCell>
         <mxCell id="RAQaAbIi6CZP93ysJ_h6-2" parent="kSQmb1OjuLACP61J_TWD-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/health-icons-outline/1/Negative.svg;labelPerimeter=1;rotation=-180;" value="" vertex="1">
-          <mxGeometry height="28" width="28" x="400" y="60" as="geometry" />
+          <mxGeometry height="28" width="28" x="425.25" y="70" as="geometry" />
         </mxCell>
         <mxCell id="RAQaAbIi6CZP93ysJ_h6-3" parent="kSQmb1OjuLACP61J_TWD-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/health-icons-outline/1/Positive.svg;labelPerimeter=1;strokeColor=#FF0000;rotation=0;" value="" vertex="1">
-          <mxGeometry height="28" width="28" x="500" y="60" as="geometry" />
+          <mxGeometry height="28" width="28" x="525.25" y="70" as="geometry" />
         </mxCell>
         <mxCell id="RAQaAbIi6CZP93ysJ_h6-4" parent="kSQmb1OjuLACP61J_TWD-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=8;align=center;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;PSU_2&lt;/div&gt;&lt;div&gt;ITECH IT6512&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="170" x="172" y="-30" as="geometry" />
+          <mxGeometry height="130" width="170" x="197.25" y="-20" as="geometry" />
         </mxCell>
         <mxCell id="RAQaAbIi6CZP93ysJ_h6-5" parent="kSQmb1OjuLACP61J_TWD-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/health-icons-outline/1/Negative.svg;labelPerimeter=1;rotation=-180;" value="" vertex="1">
-          <mxGeometry height="28" width="28" x="194.5" y="60" as="geometry" />
+          <mxGeometry height="28" width="28" x="219.75" y="70" as="geometry" />
         </mxCell>
         <mxCell id="RAQaAbIi6CZP93ysJ_h6-6" parent="kSQmb1OjuLACP61J_TWD-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/health-icons-outline/1/Positive.svg;labelPerimeter=1;strokeColor=#FF0000;rotation=0;" value="" vertex="1">
-          <mxGeometry height="28" width="28" x="294.5" y="60" as="geometry" />
+          <mxGeometry height="28" width="28" x="319.75" y="70" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
