@@ -1,0 +1,30 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="microDRIVE LP" id="hdXEUQKQPvkLCgs7Vt5x">
+    <mxGraphModel dx="3152" dy="2063" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KoEaXMqZ4Nyjyiv96MCN-1" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://cdn.images.archbee.com/MIXUvgEo5LjmssoyMwenk/ZCusGUm3kjU_6rKde4VEQ_microdrive-lp-1005014x.png?format=webp;rotation=90;" value="" vertex="1">
+          <mxGeometry height="663" width="1200" x="-174.5" y="348.5" as="geometry" />
+        </mxCell>
+        <mxCell id="KoEaXMqZ4Nyjyiv96MCN-2" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://cdn.images.archbee.com/MIXUvgEo5LjmssoyMwenk/ZCusGUm3kjU_6rKde4VEQ_microdrive-lp-1005014x.png?format=webp;rotation=90;" value="" vertex="1">
+          <mxGeometry height="663" width="1200" x="-174.5" y="328.5" as="geometry" />
+        </mxCell>
+        <mxCell id="KoEaXMqZ4Nyjyiv96MCN-3" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://cdn.images.archbee.com/MIXUvgEo5LjmssoyMwenk/ZCusGUm3kjU_6rKde4VEQ_microdrive-lp-1005014x.png?format=webp;rotation=90;clipPath=inset(9.54% 5.13% 30.33% 4.41%);" value="" vertex="1">
+          <mxGeometry height="440.4160475482912" width="1200" x="675.21" y="1029.79" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="hURADJS3654J8svEtEo7" name="Calibration Test">
+    <mxGraphModel dx="2300" dy="1505" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zmp1S1a7Sd3W5a8z5Gj5-1" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://cdn.images.archbee.com/MIXUvgEo5LjmssoyMwenk/ZCusGUm3kjU_6rKde4VEQ_microdrive-lp-1005014x.png?format=webp;rotation=90;clipPath=inset(9.54% 5.13% 30.33% 4.41%);" value="" vertex="1">
+          <mxGeometry height="230" width="626.68" x="101.66" y="518.3399999999999" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
