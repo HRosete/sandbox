@@ -486,7 +486,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="7S6qKNqOog562rE8Q8TX" name="EOL Test">
-    <mxGraphModel dx="1383" dy="939" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="688" dy="467" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -589,8 +589,8 @@
         <mxCell id="RQG7dqkiEWkvZ-8pEPmS-34" parent="RQG7dqkiEWkvZ-8pEPmS-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=8;align=center;fillColor=light-dark(#ffffff, #1a1a1a);fontColor=#333333;strokeColor=#666666;rotation=90;horizontal=0;" value="" vertex="1">
           <mxGeometry height="20" width="20" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="RQG7dqkiEWkvZ-8pEPmS-35" parent="RQG7dqkiEWkvZ-8pEPmS-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=46;align=center;fillColor=light-dark(#ffffff, #1a1a1a);fontColor=#333333;strokeColor=#666666;rotation=90;horizontal=0;" value="" vertex="1">
-          <mxGeometry height="40" width="10" x="49" y="140" as="geometry" />
+        <mxCell id="RQG7dqkiEWkvZ-8pEPmS-35" parent="RQG7dqkiEWkvZ-8pEPmS-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;align=center;fillColor=light-dark(#ffffff, #1a1a1a);fontColor=#333333;strokeColor=#666666;rotation=90;horizontal=0;" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="40" y="145" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
