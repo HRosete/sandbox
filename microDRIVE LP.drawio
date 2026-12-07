@@ -422,7 +422,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="0cPPbptd9z9nNyBiA4rA" name="SigGen BOB">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1948" dy="2423" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -472,6 +472,15 @@
         </mxCell>
         <mxCell id="EVKBl-RZ2G2pWFBDhz-s-1" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.jumpInArrow;dy=10.62;dx=21.68;arrowHead=29.05;flipH=1;legacyAnchorPoints=0;rotation=210;fillColor=#A7FCFF;strokeColor=#0FF0FC;flipV=1;strokeWidth=4;" value="" vertex="1">
           <mxGeometry height="60" width="120" x="547.5" y="439.33" as="geometry" />
+        </mxCell>
+        <mxCell id="tY3IBKpB96K3aHOhY7WF-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#CFFF04;strokeWidth=8;roundedPerimeter=1;arcSize=10;" value="" vertex="1">
+          <mxGeometry height="90" width="220" x="370" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="tY3IBKpB96K3aHOhY7WF-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFCC;strokeColor=#CFFF04;strokeWidth=4;roundedPerimeter=1;arcSize=10;fontSize=16;" value="PERF Board + EIP Sandwich" vertex="1">
+          <mxGeometry height="70" width="260" x="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="tY3IBKpB96K3aHOhY7WF-3" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.jumpInArrow;dy=10.62;dx=21.68;arrowHead=29.05;flipH=1;legacyAnchorPoints=0;rotation=75;fillColor=#FFFFCC;strokeColor=#CFFF04;flipV=0;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="60" width="90" x="558.88" y="174.49" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
