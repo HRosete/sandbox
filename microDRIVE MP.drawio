@@ -536,7 +536,7 @@
           <mxGeometry height="161" width="95" x="1423" y="908.68" as="geometry" />
         </mxCell>
         <mxCell id="9F5UbTq54U12xcbSFH7v-18" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="70" width="170" x="1564" y="772.68" as="geometry" />
+          <mxGeometry height="70" width="170" x="1564" y="786.68" as="geometry" />
         </mxCell>
         <mxCell id="9F5UbTq54U12xcbSFH7v-19" parent="9F5UbTq54U12xcbSFH7v-18" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="EIP Microcontroller Board" vertex="1">
           <mxGeometry height="10" width="161" y="60" as="geometry" />
